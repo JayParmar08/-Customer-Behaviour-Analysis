@@ -35,7 +35,7 @@ The objective of this project is to analyze customer data using Python, SQL, Exc
 ### 1. Data Collection
 Imported the customer behaviour dataset for analysis.
 
-### 2. Data Cleaning (Python & Excel)
+### 2. Data Cleaning (Python)
 - Checked for missing and duplicate values.
 - Identified and handled inconsistent data.
 - Checked data types.
